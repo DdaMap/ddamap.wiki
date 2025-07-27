@@ -1,3 +1,7 @@
+---
+lastModified: 2025-07-23T11:47:27+09:00
+---
+
 # DdaMap 기술 스택
 
 ## Frontend
@@ -7,8 +11,36 @@
 - **주요 라이브러리**:
   - React Navigation (화면 전환)
   - React Native Maps (지도 표시)
-  - **OkHttp**: HTTP 통신 라이브러리
   - Redux 또는 Context API (상태 관리)
+
+### HTTP 통신 라이브러리 옵션
+1. **Axios** ✅ (추천)
+   - 가장 인기 있는 HTTP 클라이언트
+   - Promise 기반, async/await 지원
+   - 요청/응답 인터셉터
+   - 자동 JSON 변환
+   - React Native 완벽 지원
+   
+2. **Fetch API** ✅ (내장)
+   - React Native 내장 API
+   - 추가 설치 불필요
+   - 기본적이지만 충분한 기능
+   
+3. **React Query (TanStack Query)** ✅
+   - HTTP 통신 + 상태 관리
+   - 캐싱, 동기화, 백그라운드 리페치
+   - 복잡한 앱에 적합
+
+4. **Ky** ❌ (React Native 미지원)
+   - 브라우저 환경 전용
+   - Web Streams API 필요
+   - React Native에서 호환성 문제
+
+**참고**: 
+- OkHttp는 Android 네이티브 라이브러리로 React Native에서 직접 사용 불가
+- Ky는 브라우저 전용으로 React Native 환경에서 작동하지 않음
+
+**DdaMap 선택**: Axios (크로스 플랫폼 호환성과 사용 편의성)
 
 ### 개발 도구
 - Expo 또는 React Native CLI
